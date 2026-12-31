@@ -1,0 +1,76 @@
+
+# ==============================
+# Node.js and package managers
+# ==============================
+node_modules/
+.pnpm-store/
+
+# ==============================
+# Build outputs and caches
+# ==============================
+dist/
+build/
+out/
+.next/
+.turbo/
+.cache/
+*.tsbuildinfo
+
+# ==============================
+# Environment variables and secrets
+# ==============================
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# ==============================
+# Testing and coverage
+# ==============================
+coverage/
+htmlcov/
+.coverage
+playwright-report/
+test-results/
+
+# ==============================
+# Logs
+# ==============================
+logs/
+*.log
+
+# ==============================
+# Editors and IDEs
+# ==============================
+.idea/
+.vscode/
+*.swp
+
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Infrastructure and local data
+# ==============================
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+docker-data/
