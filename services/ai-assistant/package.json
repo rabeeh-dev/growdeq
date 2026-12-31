@@ -1,0 +1,12 @@
+{
+  "name": "@growdeq/ai-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Task orchestration for Growdeq AI Assistant",
+  "scripts": {
+    "dev": "uv run --locked python -m ai_assistant.server",
+    "start": "uv run --locked python -m ai_assistant.server",
+    "build": "uv build",
+    "typecheck": "uv run --locked mypy"
+  }
+}
