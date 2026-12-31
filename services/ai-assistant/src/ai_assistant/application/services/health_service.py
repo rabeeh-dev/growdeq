@@ -19,7 +19,5 @@ class HealthService:
             "status": "ok",
             "service": "ai-assistant",
             "uptime": monotonic() - self._started_at,
-            "timestamp": datetime.now(UTC).isoformat().replace(
-                "+00:00", "Z"
-            ),
+            "timestamp": datetime.now(UTC).isoformat().replace("+00:00", "Z"),
         }

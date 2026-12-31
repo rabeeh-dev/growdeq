@@ -1,4 +1,3 @@
-
 # Growdeq
 
 ### Your Deck for Steady Growth.
@@ -36,39 +35,39 @@ architecture, infrastructure, and microservice foundations.
 Growdeq follows a microservices architecture with independent
 logical database ownership and a monorepo development structure.
 
-| ID | Microservice |
-| --- | --- |
-| S1 | Authentication |
-| S2 | Agency Workspace |
-| S3 | Subscription |
-| S4 | Project & Delivery |
-| S5 | Agency Billing |
-| S6 | Marketing |
-| S7 | Reporting & Notifications |
-| S8 | AI Assistant |
+| ID  | Microservice              |
+| --- | ------------------------- |
+| S1  | Authentication            |
+| S2  | Agency Workspace          |
+| S3  | Subscription              |
+| S4  | Project & Delivery        |
+| S5  | Agency Billing            |
+| S6  | Marketing                 |
+| S7  | Reporting & Notifications |
+| S8  | AI Assistant              |
 
 ## Planned Technology Stack
 
-| Layer | Technologies |
-| --- | --- |
-| Frontend | React, TypeScript, Tailwind CSS |
-| Backend | Node.js, Express.js, TypeScript |
-| AI Service | Python, FastAPI, LangGraph |
-| Relational Database | PostgreSQL |
-| Document Database | MongoDB |
-| Cache | Redis |
-| Vector Storage | PostgreSQL with pgvector |
-| Object Storage | Amazon S3 |
-| Synchronous Communication | REST, gRPC |
-| Asynchronous Communication | RabbitMQ |
-| API Gateway | Kong |
-| AI Models | AWS Bedrock |
-| Payments | Razorpay |
-| Infrastructure | AWS, Docker, Kubernetes |
-| CI/CD | GitHub Actions |
-| Monitoring | Prometheus, Grafana, ELK Stack |
-| Monorepo | pnpm Workspaces, Turborepo |
-| Project Management | Jira |
+| Layer                      | Technologies                    |
+| -------------------------- | ------------------------------- |
+| Frontend                   | React, TypeScript, Tailwind CSS |
+| Backend                    | Node.js, Express.js, TypeScript |
+| AI Service                 | Python, FastAPI, LangGraph      |
+| Relational Database        | PostgreSQL                      |
+| Document Database          | MongoDB                         |
+| Cache                      | Redis                           |
+| Vector Storage             | PostgreSQL with pgvector        |
+| Object Storage             | Amazon S3                       |
+| Synchronous Communication  | REST, gRPC                      |
+| Asynchronous Communication | RabbitMQ                        |
+| API Gateway                | Kong                            |
+| AI Models                  | AWS Bedrock                     |
+| Payments                   | Razorpay                        |
+| Infrastructure             | AWS, Docker, Kubernetes         |
+| CI/CD                      | GitHub Actions                  |
+| Monitoring                 | Prometheus, Grafana, ELK Stack  |
+| Monorepo                   | pnpm Workspaces, Turborepo      |
+| Project Management         | Jira                            |
 
 ## Planned Repository Structure
 

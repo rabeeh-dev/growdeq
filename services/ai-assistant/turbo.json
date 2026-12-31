@@ -10,6 +10,9 @@
     },
     "dev": {
       "passThroughEnv": ["APP_ENV", "HOST", "PORT"]
+    },
+    "lint": {
+      "cache": false
     }
   }
 }
