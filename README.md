@@ -57,7 +57,7 @@ logical database ownership and a monorepo development structure.
 | Relational Database | PostgreSQL |
 | Document Database | MongoDB |
 | Cache | Redis |
-| Vector Database | Pinecone |
+| Vector Storage | PostgreSQL with pgvector |
 | Object Storage | Amazon S3 |
 | Synchronous Communication | REST, gRPC |
 | Asynchronous Communication | RabbitMQ |
