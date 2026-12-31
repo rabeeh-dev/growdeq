@@ -125,6 +125,8 @@ Stable releases are merged from develop into main.
 - Handle errors consistently.
 - Write appropriate automated tests.
 - Keep dependencies relevant and minimal.
+For detailed coding conventions, see the
+[Growdeq Coding Standards](docs/coding-standards.md).
 
 ## 8. Microservice Boundaries
 
