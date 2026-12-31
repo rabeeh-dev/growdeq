@@ -1,4 +1,3 @@
-
 import { createApp } from "./app.js";
 import { env } from "./config/env.js";
 import { createContainer } from "./bootstrap/container.js";
@@ -8,9 +7,7 @@ const container = createContainer();
 const app = createApp(container.healthRouter);
 
 const server = app.listen(env.PORT, env.HOST, () => {
-  console.log(
-    `Subscription service running on http://${env.HOST}:${env.PORT}`,
-  );
+  console.log(`Subscription service running on http://${env.HOST}:${env.PORT}`);
 });
 
 server.on("error", (error: Error) => {

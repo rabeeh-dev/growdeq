@@ -1,4 +1,3 @@
-
 # Contributing to Growdeq
 
 This document defines the development workflow, Git conventions,
@@ -8,14 +7,14 @@ code quality expectations, and contribution guidelines for Growdeq.
 
 Growdeq follows a simplified Git Flow branching strategy.
 
-| Branch | Purpose |
-| --- | --- |
-| main | Stable, release-ready code |
-| develop | Integration of ongoing development work |
-| feature/* | New features and development tasks |
-| fix/* | Bug fixes during development |
-| hotfix/* | Urgent fixes to released code |
-| release/* | Release preparation when required |
+| Branch    | Purpose                                 |
+| --------- | --------------------------------------- |
+| main      | Stable, release-ready code              |
+| develop   | Integration of ongoing development work |
+| feature/* | New features and development tasks      |
+| fix/*     | Bug fixes during development            |
+| hotfix/*  | Urgent fixes to released code           |
+| release/* | Release preparation when required       |
 
 Do not commit directly to main or develop during normal development.
 
@@ -46,18 +45,18 @@ Format:
 
 Supported commit types:
 
-| Type | Purpose |
-| --- | --- |
-| feat | New functionality |
-| fix | Bug fix |
-| docs | Documentation changes |
-| chore | Maintenance and configuration |
-| refactor | Code restructuring |
-| test | Test additions or changes |
-| build | Build system and dependencies |
-| ci | CI/CD configuration |
-| perf | Performance improvements |
-| style | Code formatting |
+| Type     | Purpose                       |
+| -------- | ----------------------------- |
+| feat     | New functionality             |
+| fix      | Bug fix                       |
+| docs     | Documentation changes         |
+| chore    | Maintenance and configuration |
+| refactor | Code restructuring            |
+| test     | Test additions or changes     |
+| build    | Build system and dependencies |
+| ci       | CI/CD configuration           |
+| perf     | Performance improvements      |
+| style    | Code formatting               |
 
 Examples:
 
@@ -125,8 +124,8 @@ Stable releases are merged from develop into main.
 - Handle errors consistently.
 - Write appropriate automated tests.
 - Keep dependencies relevant and minimal.
-For detailed coding conventions, see the
-[Growdeq Coding Standards](docs/coding-standards.md).
+  For detailed coding conventions, see the
+  [Growdeq Coding Standards](docs/coding-standards.md).
 
 ## 8. Microservice Boundaries
 

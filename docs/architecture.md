@@ -1,4 +1,3 @@
-
 # Growdeq Architecture Standards
 
 ## 1. Architectural Overview
@@ -14,16 +13,16 @@ The following standards apply to all future implementation.
 
 ## 2. Microservice Boundaries
 
-| ID | Service | Runtime | Database |
-| --- | --- | --- | --- |
-| S1 | Authentication | Node.js | PostgreSQL |
-| S2 | Agency Workspace | Node.js | PostgreSQL |
-| S3 | Subscription | Node.js | PostgreSQL |
-| S4 | Project & Delivery | Node.js | PostgreSQL |
-| S5 | Agency Billing | Node.js | PostgreSQL |
-| S6 | Marketing | Node.js | MongoDB |
-| S7 | Reporting & Notifications | Node.js | PostgreSQL |
-| S8 | AI Assistant | Python | PostgreSQL + pgvector |
+| ID  | Service                   | Runtime | Database              |
+| --- | ------------------------- | ------- | --------------------- |
+| S1  | Authentication            | Node.js | PostgreSQL            |
+| S2  | Agency Workspace          | Node.js | PostgreSQL            |
+| S3  | Subscription              | Node.js | PostgreSQL            |
+| S4  | Project & Delivery        | Node.js | PostgreSQL            |
+| S5  | Agency Billing            | Node.js | PostgreSQL            |
+| S6  | Marketing                 | Node.js | MongoDB               |
+| S7  | Reporting & Notifications | Node.js | PostgreSQL            |
+| S8  | AI Assistant              | Python  | PostgreSQL + pgvector |
 
 Each service must maintain independent logical data ownership.
 

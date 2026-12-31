@@ -17,9 +17,7 @@ def create_app() -> FastAPI:
         lifespan=lifespan,
     )
 
-    health_router = create_health_router(
-        container.health_service
-    )
+    health_router = create_health_router(container.health_service)
 
     app.include_router(health_router)
 

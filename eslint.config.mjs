@@ -20,19 +20,14 @@ export default defineConfig([
   {
     files: ["services/*/src/**/*.ts"],
 
-    extends: [
-      js.configs.recommended,
-      tseslint.configs.recommendedTypeChecked,
-    ],
+    extends: [js.configs.recommended, tseslint.configs.recommendedTypeChecked],
 
     languageOptions: {
       globals: globals.node,
 
       parserOptions: {
         projectService: true,
-        tsconfigRootDir: fileURLToPath(
-          new URL(".", import.meta.url)
-        ),
+        tsconfigRootDir: fileURLToPath(new URL(".", import.meta.url)),
       },
     },
 

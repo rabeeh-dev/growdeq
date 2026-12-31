@@ -4,7 +4,6 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 
-
 logger = logging.getLogger("uvicorn.error")
 
 
