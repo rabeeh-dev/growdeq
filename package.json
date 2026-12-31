@@ -14,7 +14,9 @@
     "build": "turbo run build",
     "lint": "turbo run lint",
     "test": "turbo run test",
-    "typecheck": "turbo run typecheck"
+    "typecheck": "turbo run typecheck",
+    "format": "prettier --write . && pnpm --filter @growdeq/ai-assistant run format",
+    "format:check": "prettier --check . && pnpm --filter @growdeq/ai-assistant run format:check"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",

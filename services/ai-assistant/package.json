@@ -7,6 +7,10 @@
     "dev": "uv run --locked python -m ai_assistant.server",
     "start": "uv run --locked python -m ai_assistant.server",
     "build": "uv build",
-    "typecheck": "uv run --locked mypy"
+    "typecheck": "uv run --locked mypy",
+    "lint": "uv run --locked ruff check src tests",
+    "lint:fix": "uv run --locked ruff check --fix src tests",
+    "format": "uv run --locked ruff format src tests",
+    "format:check": "uv run --locked ruff format --check src tests"
   }
 }

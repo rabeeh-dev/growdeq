@@ -19,6 +19,7 @@ packages = ["src/ai_assistant"]
 [dependency-groups]
 dev = [
     "mypy>=2.5.0",
+    "ruff>=0.17.8",
 ]
 
 [tool.mypy]
@@ -27,3 +28,24 @@ strict = true
 pretty = true
 show_error_codes = true
 files = ["src/ai_assistant"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E4",
+    "E7",
+    "E9",
+    "F",
+    "I",
+    "UP",
+    "B",
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
